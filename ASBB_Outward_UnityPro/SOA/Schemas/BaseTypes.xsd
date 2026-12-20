@@ -1,0 +1,243 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xs:schema xmlns="http://unityservices.unityinfotech.com/FinRequest/BaseTypes" targetNamespace="http://unityservices.unityinfotech.com/FinRequest/BaseTypes" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+   <xs:simpleType name="ST_Date">
+      <xs:restriction base="xs:string">
+         <xs:length value="6"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_ReferenceNo">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="16"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Currency">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="3"/>
+         <xs:enumeration value="BHD"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_COVType">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="1"/>
+         <xs:enumeration value="O"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_COVRecType">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="3"/>
+         <xs:enumeration value="2C2"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_RefType">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="1"/>
+         <xs:enumeration value="O"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_RefRecType">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="3"/>
+         <xs:enumeration value="192"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_RefInstRecType">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="3"/>
+         <xs:enumeration value="292"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Amount">
+      <xs:restriction base="xs:string">
+         <xs:maxLength value="17"/>
+         <xs:minLength value="1"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_FileName">
+      <xs:restriction base="xs:string"/>
+   </xs:simpleType>
+   <xs:simpleType name="ST_SlNo">
+      <xs:restriction base="xs:string">
+         <xs:maxLength value="5"/>
+         <xs:minLength value="1"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Priority">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:enumeration value="S"/>
+         <xs:enumeration value="U"/>
+         <xs:enumeration value="N"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_MessageType">
+      <xs:restriction base="xs:string">
+         <xs:maxLength value="3"/>
+         <xs:minLength value="3"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Narrative1">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="3"/>
+         <xs:maxLength value="35"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Narrative2">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="3"/>
+         <xs:maxLength value="35"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Line35">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="35"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Line11">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="11"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Line50">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="50"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_BeneficiaryInst">
+      <xs:restriction base="xs:string">
+         <xs:maxLength value="13"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_TxnTypeCode">
+      <xs:restriction base="xs:string">
+         <xs:length value="3"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_accountType">
+      <xs:restriction base="swiftCharset_X_Type">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="34"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_chargecodeType">
+      <xs:restriction base="swiftDataType_a_Type">
+         <xs:enumeration value="OUR"/>
+         <xs:length value="3"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_ExchRateType">
+      <xs:restriction base="swiftDataType_d_Type">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="12"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_Code4Type">
+      <xs:restriction base="swiftDataType_c_Type">
+         <xs:maxLength value="8"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_ServiceCode">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="29"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_SubServiceCode">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="26"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_ChannelCode">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:enumeration value="BRANCH"/>
+         <xs:enumeration value="IBANK"/>
+         <xs:enumeration value="MBANK"/>
+         <xs:minLength value="5"/>
+         <xs:maxLength value="6"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_PaymentMethodCode">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:enumeration value="CASH"/>
+         <xs:enumeration value="CARD"/>
+         <xs:enumeration value="CASA"/>
+         <xs:enumeration value="CHEQ"/>
+         <xs:enumeration value="OTHR"/>
+         <xs:length value="4"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_IDType">
+      <xs:restriction base="xs:string">
+         <xs:enumeration value="CPR"/>
+         <xs:enumeration value="CR"/>
+         <xs:enumeration value="SID"/>
+         <xs:enumeration value="BNRN"/>
+         <xs:enumeration value="CCPR"/>
+         <xs:enumeration value="SN"/>
+         <xs:enumeration value="SCN"/>
+         <xs:enumeration value="VN"/>
+         <xs:enumeration value="PN"/>
+         <xs:enumeration value="UN"/>
+         <xs:enumeration value="FRID"/>
+         <xs:enumeration value="GCC"/>
+         <xs:enumeration value="PIN"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_IDNumber">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="15"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_OperatorCode">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="0"/>
+         <xs:maxLength value="29"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_BillNumber">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="0"/>
+         <xs:maxLength value="26"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_PaymentAcceptanceOutletCode">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="0"/>
+         <xs:maxLength value="29"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_billerCode">
+      <xs:restriction base="xs:string">
+         <xs:minLength value="1"/>
+         <xs:maxLength value="31"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_ResponseCode">
+      <xs:restriction base="xs:NMTOKEN">
+         <xs:length value="1"/>
+         <xs:enumeration value="0"/>
+         <xs:enumeration value="1"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="ST_CustomFieldType_t">
+      <xs:restriction base="xs:string">
+         <xs:enumeration value="STRING"/>
+      </xs:restriction>
+   </xs:simpleType>
+   <xs:simpleType name="swiftCharset_X_Type">
+      <xs:restriction base="xs:string"/>
+   </xs:simpleType>
+   <xs:simpleType name="swiftDataType_a_Type">
+      <xs:restriction base="xs:string"/>
+   </xs:simpleType>
+   <xs:simpleType name="swiftDataType_c_Type">
+      <xs:restriction base="xs:string"/>
+   </xs:simpleType>
+   <xs:simpleType name="swiftDataType_d_Type">
+      <xs:restriction base="xs:string"/>
+   </xs:simpleType>
+</xs:schema>

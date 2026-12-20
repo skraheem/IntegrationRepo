@@ -1,0 +1,155 @@
+<?xml version = "1.0" encoding = "UTF-8" ?>
+<!--
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+  Oracle JDeveloper BPEL Designer 
+  
+  Created: Mon Dec 04 09:24:17 AST 2017
+  Author:  n.alsammak
+  Type: BPEL 2.0 Process
+  Purpose: Synchronous BPEL Process
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+-->
+<process name="ASBB_eftspro_inward_SynchBPEL"
+               targetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL"
+               xmlns="http://docs.oasis-open.org/wsbpel/2.0/process/executable"
+               xmlns:client="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL"
+               xmlns:ora="http://schemas.oracle.com/xpath/extension"
+               xmlns:ui="http://xmlns.oracle.com/soa/designer"
+               xmlns:bpelx="http://schemas.oracle.com/bpel/extension"
+         xmlns:bpel="http://docs.oasis-open.org/wsbpel/2.0/process/executable"
+         xmlns:ns1="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med2"
+         xmlns:oraext="http://www.oracle.com/XSL/Transform/java/oracle.tip.pc.services.functions.ExtFunc"
+         xmlns:bpm="http://xmlns.oracle.com/bpmn20/extensions"
+         xmlns:xp20="http://www.oracle.com/XSL/Transform/java/oracle.tip.pc.services.functions.Xpath20"
+         xmlns:ess="http://xmlns.oracle.com/scheduler" xmlns:hwf="http://xmlns.oracle.com/bpel/workflow/xpath"
+         xmlns:xref="http://www.oracle.com/XSL/Transform/java/oracle.tip.xref.xpath.XRefXPathFunctions"
+         xmlns:dvm="http://www.oracle.com/XSL/Transform/java/oracle.tip.dvm.LookupValue"
+         xmlns:bpws="http://schemas.xmlsoap.org/ws/2003/03/business-process/"
+         xmlns:xdk="http://schemas.oracle.com/bpel/extension/xpath/function/xdk"
+         xmlns:ids="http://xmlns.oracle.com/bpel/services/IdentityService/xpath"
+         xmlns:ldap="http://schemas.oracle.com/xpath/extension/ldap"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.bmiInward.org"
+         xmlns:ns3="http://xmlns.oracle.com/Application8/ASBB_Inward_UnityPro/EFRMSend">
+
+    <import ui:processWSDL="true" namespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL" location="../WSDLs/ASBB_eftspro_inward_SynchBPEL.wsdl" importType="http://schemas.xmlsoap.org/wsdl/"/>
+    <!-- 
+      ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+        PARTNERLINKS                                                      
+        List of services participating in this BPEL process               
+      ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+    --> 
+  <partnerLinks>
+    <!-- 
+      The 'client' role represents the requester of this service. It is 
+      used for callback. The location and correlation information associated
+      with the client role are automatically set using WS-Addressing.
+    -->
+    <partnerLink name="asbb_eftspro_inward_synchbpel_client" partnerLinkType="client:ASBB_eftspro_inward_SynchBPEL" myRole="ASBB_eftspro_inward_SynchBPELProvider"/>
+    <partnerLink name="ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2"
+                 partnerLinkType="ns1:ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2" partnerRole="execute_ptt"/>
+    <partnerLink name="EFRMSend" partnerLinkType="ns3:EFRMSend" partnerRole="EFRMSendProvider"/>
+  </partnerLinks>
+
+  <!-- 
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+      VARIABLES                                                        
+      List of messages and XML documents used within this BPEL process 
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+  -->
+  <variables>
+    <!-- Reference to the message passed as input during initiation -->
+    <variable name="inputVariable" messageType="client:ASBB_eftspro_inward_SynchBPELRequestMessage"/>
+
+    <!-- Reference to the message that will be returned to the requester-->
+    <variable name="outputVariable" messageType="client:ASBB_eftspro_inward_SynchBPELResponseMessage"/>
+    <variable name="Inv_efts_Inward_InputVariable" messageType="ns1:requestMessage"/>
+    <variable name="Inv_efts_Inward_OutputVariable" messageType="ns1:replyMessage"/>
+    <variable name="EFRM_In" messageType="ns3:send_inputMessage"/>
+    <!--<variable name="EFRM_Out" messageType="ns3:send_outputMessage"/>-->
+  </variables>
+  <!-- 
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+     ORCHESTRATION LOGIC                                               
+     Set of activities coordinating the flow of messages across the    
+     services integrated within this business process                  
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+  -->
+  <sequence name="main">
+
+    <!-- Receive input from requestor. (Note: This maps to operation defined in ASBB_eftspro_inward_SynchBPEL.wsdl) -->
+    <receive name="receiveInput" partnerLink="asbb_eftspro_inward_synchbpel_client" portType="client:ASBB_eftspro_inward_SynchBPEL" operation="process" variable="inputVariable" createInstance="yes"/>
+    <flow name="Flow1">
+      <sequence name="Sequence">
+        <scope name="Scope1">
+          <faultHandlers>
+            <catchAll>
+              <sequence>
+                <assign name="AssignCatchAll">
+                  <copy>
+                    <from>'Failed'</from>
+                    <to>$outputVariable.payload/ns2:Inward_Resp/ns2:Inward_Resp/ns2:Transaction_Status</to>
+                  </copy>
+                  <copy>
+                    <from>'Unknown Error. Please contact administrator'</from>
+                    <to>$outputVariable.payload/ns2:Inward_Resp/ns2:Inward_Resp/ns2:Transaction_Details/ns2:Transaction_Message</to>
+                  </copy>
+                </assign>
+                <reply name="ReplyCatchAll" partnerLink="asbb_eftspro_inward_synchbpel_client" variable="outputVariable"
+                       portType="client:ASBB_eftspro_inward_SynchBPEL" operation="process"/>
+              </sequence>
+            </catchAll>
+          </faultHandlers>
+          <sequence>
+            <assign name="Trans_EFTS_Inward_Inp">
+              <bpelx:annotation>
+                <bpelx:pattern patternName="bpelx:transformation"></bpelx:pattern>
+              </bpelx:annotation>
+              <copy>
+                <from>ora:doXSLTransformForDoc("../Transformations/Trans_EFTS_Inward_Inp_BPEL.xsl", $inputVariable.payload)</from>
+                <to variable="Inv_efts_Inward_InputVariable" part="request"/>
+              </copy>
+            </assign>
+            <invoke name="Inv_efts_Inward" partnerLink="ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2"
+                    portType="ns1:execute_ptt" operation="execute" inputVariable="Inv_efts_Inward_InputVariable"
+                    outputVariable="Inv_efts_Inward_OutputVariable" bpelx:invokeAsDetail="no"/>
+            <assign name="Tran_Efts_Inward_Reply">
+              <bpelx:annotation>
+                <bpelx:pattern patternName="bpelx:transformation"></bpelx:pattern>
+              </bpelx:annotation>
+              <copy>
+                <from>ora:doXSLTransformForDoc("../Transformations/Tran_Efts_Inward_Reply_BPEL.xsl", $Inv_efts_Inward_OutputVariable.reply)</from>
+                <to variable="outputVariable" part="payload"/>
+              </copy>
+            </assign>
+            <reply name="replyOutput" partnerLink="asbb_eftspro_inward_synchbpel_client"
+                   portType="client:ASBB_eftspro_inward_SynchBPEL" operation="process" variable="outputVariable"/>
+          </sequence>
+        </scope>
+      </sequence>
+      <sequence name="Sequence2">
+        <scope name="Scope2">
+          <if name="If1">
+            <condition>($inputVariable.payload/ns2:Inward_Req/ns2:Target='INW_DD' or $inputVariable.payload/ns2:Inward_Req/ns2:Target='FT_SC_inw' or $inputVariable.payload/ns2:Inward_Req/ns2:Target='FT_Batch_inw' or $inputVariable.payload/ns2:Inward_Req/ns2:Target='INW_DNS')</condition>
+            <sequence>
+              <assign name="TransEFRm">
+                <bpelx:annotation>
+                  <bpelx:pattern patternName="bpelx:transformation"></bpelx:pattern>
+                </bpelx:annotation>
+                <copy>
+                  <from>ora:doXSLTransformForDoc("../Transformations/EFRMIn.xsl", $inputVariable.payload)</from>
+                  <to variable="EFRM_In" part="request"/>
+                </copy>
+              </assign>
+              <invoke name="Invoke_EFRM" bpelx:invokeAsDetail="no" partnerLink="EFRMSend" portType="ns3:EFRMSend_ptt"
+                      operation="send" inputVariable="EFRM_In"/>
+            </sequence>
+            <else>
+              <empty name="DoNothing"/>
+            </else>
+          </if>
+        </scope>
+      </sequence>
+    </flow>
+    <!-- Generate reply to synchronous request -->
+  </sequence>
+</process>

@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Mediator name="ASBB_Outward_Med2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" wsdlTargetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_Med2" xmlns="http://xmlns.oracle.com/sca/1.0/mediator" xmlns:inp1="http://www.BMIOutward.org">
+   <operation name="execute" deliveryPolicy="AllOrNothing" priority="4" validateSchema="false">
+      <switch>
+         <case executionType="sequential" name="T24_Outward_Sal_Revers.RETURNEFTSSALARY">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'Salary_Reversal_FT'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_RETURNEFTSSALARY_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_Sal_Revers" operation="RETURNEFTSSALARY">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/RETURNEFTSSALARYResponse_To_BMI_Outward_RS.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_SD_FT.TWSEFTSFawriPlusOutwardSingle">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'Outward_FT'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_TWSEFTSFawriPlusOutwardSingle1_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_SD_FT" operation="TWSEFTSFawriPlusOutwardSingle">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/TWSEFTSFawriPlusOutwardSingleResponse_To_BMI_Outward1.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_SD_Batch.TWSEFTSFawriOutwardBatch">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'Outward_Batch102'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_TWSEFTSFawriOutwardBatch1_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_SD_Batch" operation="TWSEFTSFawriOutwardBatch">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/TWSEFTSFawriOutwardBatchResponse_To_BMI_Outward1_RS.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_BillPay_FT.CREATEEFTSINPUT">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'BillPay_FT'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_CREATEEFTSINPUT_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_BillPay_FT" operation="CREATEEFTSINPUT">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/CREATEEFTSINPUTResponse_To_BMI_Outward_RS.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_Salary_FT.CREATEEFTSSALARY">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'SalaryPay_FT'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_CREATEEFTSSALARY_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_Salary_FT" operation="CREATEEFTSSALARY">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/CREATEEFTSSALARYResponse_To_BMI_Outward_RS.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_Salary_FT.CREATEEFTSSALARY_Validate">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'SalaryPay_FT_Validate'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_CREATEEFTSSALARY_Validate_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_Salary_FT" operation="CREATEEFTSSALARY_Validate">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/CREATEEFTSSALARY_ValidateResponse_To_BMI_Outward_Rs.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_SD_Batch.TWSEFTSFawriOutwardBatch_Validate">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'Outward_Batch102_Validate'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_TWSEFTSFawriOutwardBatch_Validate1_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_SD_Batch" operation="TWSEFTSFawriOutwardBatch_Validate">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/TWSEFTSFawriOutwardBatch_ValidateResponse_To_BMI_Outward1_Rs.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="T24_Outward_SD_FT.CREATEEFTSOWSC_Validate">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'Validate_FT'</expression>
+            </condition>
+            <action/>
+         </case>
+         <case executionType="sequential" name="T24_Outward_BillPay_FT.CREATEEFTSINPUT_Validate">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'BillPay_FT_Validate'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_CREATEEFTSINPUT_Validate_RQ.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="T24_Outward_BillPay_FT" operation="CREATEEFTSINPUT_Validate">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/CREATEEFTSINPUT_ValidateResponse_To_BMI_Outward_RS.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+         <case executionType="sequential" name="Unity_Outward_FT.fundTransfer_2">
+            <condition language="xpath">
+               <expression>$in.request/inp1:BMI_Outward/inp1:BMIOutward_Req/inp1:Target = 'Teller_Outward'</expression>
+            </condition>
+            <action>
+               <transform>
+                  <part name="$out.parameters" function="xslt(../Transformations/BMI_Outward_To_fundTransfer_RQ1.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="Unity_Outward_FT" operation="fundTransfer">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/fundTransferResponse_To_BMI_Outward_RS.xsl, $in.parameters)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+                  <onFault type="fault"/>
+               </invoke>
+            </action>
+         </case>
+      </switch>
+   </operation>
+</Mediator>

@@ -1,0 +1,2678 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.bmiInward.org" targetNamespace="http://www.bmiInward.org" elementFormDefault="qualified">
+   <xsd:element name="EFTSInward">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="Inward_Req" type="EFTSReq"/>
+            <xsd:element name="Inward_Resp" type="EFTSRes"/>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+   <xsd:complexType name="EFTSReq">
+      <xsd:sequence>
+         <xsd:element ref="Inward_Req"/>
+         <xsd:element name="Target" type="xsd:string"/>
+         <xsd:element name="UNIQUE_ID" type="xsd:string"/>
+      </xsd:sequence>
+   </xsd:complexType>
+   <xsd:complexType name="EFTSRes">
+      <xsd:sequence>
+         <xsd:element ref="Inward_Resp"/>
+      </xsd:sequence>
+   </xsd:complexType>
+   <xsd:element name="Inward_Req">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="headers" maxOccurs="1">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="password" type="xsd:string"/>
+                     <xsd:element name="userName" type="xsd:string"/>
+                     <xsd:element name="messagePort" type="xsd:string"/>
+                     <xsd:element name="company" type="xsd:string"/>
+                  </xsd:sequence>
+               </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="Inward_103_Funds_Transfer_INAU_Req" minOccurs="0">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="TRANSACTIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTDR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITVDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTCR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TREASURYRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NEGDEALERREFNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROCESSINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gORDERINGCUST" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGCUST" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGCUS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGCUS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gORDERINGBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHEQUENUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gPAYMENTDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="PAYMENTDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPAYDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPAYDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BCBANKSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVERBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRECCORRBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="RECCORRBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTERMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gININTMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="MAILING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGESACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGECOMDISPLAY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COMMISSIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCOMMISSIONTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCOMMISSIONTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="COMMISSIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHARGECODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCHARGETYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCHARGETYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="CHARGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CUSTOMERSPREAD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BASECURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTRECUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTREDEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNTODEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PRIORITYTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBKTOBKINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBKTOBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="EXPOSUREDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="FEDFUNDS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="POSITIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NOOFBATCHITEMS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gFREETEXTMSGTO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="FREETEXTMSGTO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gMESSAGE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="MESSAGE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gTAXTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mTAXTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="TAXTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="TAXAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="AMOUNTDEBITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMOUNTCREDITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALCHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALTAXAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTOMERRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINRECCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INRECCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INWARDPAYTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TELEXFROMCUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYINREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDELIVERYOUTREF" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DELIVERYOUTREF" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CREDITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCTWITHBKACNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTDEBITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTCREDITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCTOTTAXAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCALCHARGEAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCPOSCHGSAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MKTGEXCHPROFIT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEINPUTMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTGROUPLEVEL" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SENDPAYMENTYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEALMARKET" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGEDCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINREASONOVE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INREASONOVE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DEALERDESK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECALCFWDRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNCHEQUE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRAWNACCOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCOUNTINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSTRCTNCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSTRCTNCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="COLLREMBK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDRECSID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMM" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMMLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHG" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRELATEDMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mRELATEDMSG" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="RELATEDMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgTIMEIND" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="TIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTIMEIND" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSENDTOPARTY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mSENDTOPARTY" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="SENDTOPARTY" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgBKTOBKOUT" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="BKTOBKOUT" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                       <xsd:element name="MESSAGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="REVERSALMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RELATEDREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININSTRCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININSTRCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPROCESSERR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPROCESSERR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINSWIFTMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSWIFTMSG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="ACCTWITHBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INACCTBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECCORRBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INRECCORRACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INTERMEDBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ININTERMEDACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INSTRUCTEDAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININTERMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTERMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INEXCHRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEFIXING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COVERMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gIN3RDREIMBBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="IN3RDREIMBBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="IN3RDREIMBACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MT103TYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTENDFORMAT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gEXTENDINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="EXTENDINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RATEFIXINGIND" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INWSENDBIC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCHG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCHG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INRECCHG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCHGREQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTSNDCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHGADVICEMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDCOVERID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NETTINGSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUTHDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BKOPERATIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMINFLOWRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PARENTTXNID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ROUNDTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENEFICIARYID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gMSGTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mMSGTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="MSGTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="MSGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSIGNATORY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="SIGNATORY" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CARDNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCARDTXNDETAIL" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CARDTXNDETAIL" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCORDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCORDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCINTMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCINTMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCACCWITBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCACCWITBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCBKTBKIN" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCBKTBKIN" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TFSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUEDRAWN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUECHEQUETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYEENAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKREGISTER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SERIESID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANDEBIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCREDIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANRECCORRBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANINTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANORDCUSTACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCHARGESACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BICIBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBICIBANBENNAME" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BICIBANBENNAME" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BICIBANBENCITY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED7" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED6" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED5" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED4" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED3" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED2" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED1" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gSTMTNOS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="STMTNOS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gOVERRIDE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="OVERRIDE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RECORDSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINPUTTER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPUTTER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gDATETIME" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DATETIME" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="AUTHORISER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEPTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITORCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITDATETIME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOANTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCONID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LASTVERSION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCUSTID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUPPLIER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATUNIQUEID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="REASON" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BCSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUECOLLID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVECHQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MGRCHQNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVINGBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ALTREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDHOLDERNAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPEMPLOYER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPKEY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CPRNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMENTOPTION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BALAFTTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMTERMID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BINNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PYMTSTOPTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUANCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBAN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COLLBRNCH" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTCOMMENTS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gCR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMGENMAPID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATSEQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                  </xsd:sequence>
+                  <xsd:attribute name="id" type="xsd:string"/>
+               </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="Inward_102_Funds_Transfer_Req" minOccurs="0">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="TRANSACTIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTDR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITVDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTCR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TREASURYRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NEGDEALERREFNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROCESSINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gORDERINGCUST" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGCUST" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGCUS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGCUS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gORDERINGBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHEQUENUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gPAYMENTDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="PAYMENTDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPAYDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPAYDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BCBANKSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVERBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRECCORRBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="RECCORRBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTERMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gININTMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="MAILING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGESACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGECOMDISPLAY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COMMISSIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCOMMISSIONTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCOMMISSIONTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="COMMISSIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHARGECODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCHARGETYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCHARGETYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="CHARGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CUSTOMERSPREAD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BASECURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTRECUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTREDEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNTODEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PRIORITYTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBKTOBKINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBKTOBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="EXPOSUREDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="FEDFUNDS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="POSITIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NOOFBATCHITEMS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gFREETEXTMSGTO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="FREETEXTMSGTO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gMESSAGE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="MESSAGE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gTAXTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mTAXTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="TAXTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="TAXAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="AMOUNTDEBITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMOUNTCREDITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALCHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALTAXAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTOMERRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINRECCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INRECCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INWARDPAYTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TELEXFROMCUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYINREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDELIVERYOUTREF" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DELIVERYOUTREF" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CREDITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCTWITHBKACNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTDEBITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTCREDITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCTOTTAXAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCALCHARGEAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCPOSCHGSAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MKTGEXCHPROFIT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEINPUTMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTGROUPLEVEL" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SENDPAYMENTYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEALMARKET" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGEDCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINREASONOVE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INREASONOVE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DEALERDESK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECALCFWDRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNCHEQUE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRAWNACCOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCOUNTINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSTRCTNCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSTRCTNCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="COLLREMBK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDRECSID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMM" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMMLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHG" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRELATEDMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mRELATEDMSG" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="RELATEDMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgTIMEIND" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="TIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTIMEIND" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSENDTOPARTY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mSENDTOPARTY" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="SENDTOPARTY" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgBKTOBKOUT" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="BKTOBKOUT" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                       <xsd:element name="MESSAGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="REVERSALMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RELATEDREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININSTRCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININSTRCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPROCESSERR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPROCESSERR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINSWIFTMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSWIFTMSG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="ACCTWITHBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INACCTBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECCORRBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INRECCORRACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INTERMEDBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ININTERMEDACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INSTRUCTEDAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININTERMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTERMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INEXCHRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEFIXING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COVERMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gIN3RDREIMBBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="IN3RDREIMBBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="IN3RDREIMBACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MT103TYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTENDFORMAT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gEXTENDINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="EXTENDINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RATEFIXINGIND" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INWSENDBIC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCHG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCHG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INRECCHG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCHGREQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTSNDCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHGADVICEMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDCOVERID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NETTINGSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUTHDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BKOPERATIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMINFLOWRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PARENTTXNID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ROUNDTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENEFICIARYID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gMSGTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mMSGTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="MSGTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="MSGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSIGNATORY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="SIGNATORY" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CARDNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCARDTXNDETAIL" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CARDTXNDETAIL" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCORDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCORDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCINTMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCINTMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCACCWITBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCACCWITBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCBKTBKIN" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCBKTBKIN" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TFSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUEDRAWN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUECHEQUETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYEENAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKREGISTER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SERIESID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANDEBIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCREDIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANRECCORRBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANINTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANORDCUSTACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCHARGESACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BICIBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBICIBANBENNAME" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BICIBANBENNAME" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BICIBANBENCITY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED7" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED6" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED5" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED4" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED3" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED2" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED1" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gSTMTNOS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="STMTNOS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gOVERRIDE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="OVERRIDE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RECORDSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINPUTTER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPUTTER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gDATETIME" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DATETIME" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="AUTHORISER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEPTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITORCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITDATETIME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOANTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCONID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LASTVERSION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCUSTID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUPPLIER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATUNIQUEID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="REASON" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BCSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUECOLLID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVECHQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MGRCHQNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVINGBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ALTREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDHOLDERNAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPEMPLOYER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPKEY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CPRNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMENTOPTION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BALAFTTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMTERMID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BINNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PYMTSTOPTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUANCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBAN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COLLBRNCH" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTCOMMENTS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gCR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMGENMAPID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATSEQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                  </xsd:sequence>
+                  <xsd:attribute name="id" type="xsd:string"/>
+               </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="Inward_DD_Req" minOccurs="0">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="TRANSACTIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTDR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITVDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTCR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TREASURYRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NEGDEALERREFNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROCESSINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gORDERINGCUST" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGCUST" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGCUS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGCUS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gORDERINGBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHEQUENUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gPAYMENTDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="PAYMENTDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPAYDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPAYDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BCBANKSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVERBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRECCORRBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="RECCORRBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTERMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gININTMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="MAILING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGESACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGECOMDISPLAY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COMMISSIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCOMMISSIONTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCOMMISSIONTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="COMMISSIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHARGECODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCHARGETYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCHARGETYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="CHARGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CUSTOMERSPREAD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BASECURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTRECUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTREDEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNTODEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PRIORITYTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBKTOBKINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBKTOBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="EXPOSUREDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="FEDFUNDS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="POSITIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NOOFBATCHITEMS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gFREETEXTMSGTO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="FREETEXTMSGTO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gMESSAGE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="MESSAGE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gTAXTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mTAXTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="TAXTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="TAXAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="AMOUNTDEBITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMOUNTCREDITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALCHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALTAXAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTOMERRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINRECCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INRECCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INWARDPAYTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TELEXFROMCUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYINREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDELIVERYOUTREF" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DELIVERYOUTREF" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CREDITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCTWITHBKACNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTDEBITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTCREDITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCTOTTAXAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCALCHARGEAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCPOSCHGSAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MKTGEXCHPROFIT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEINPUTMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTGROUPLEVEL" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SENDPAYMENTYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEALMARKET" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGEDCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINREASONOVE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INREASONOVE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DEALERDESK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECALCFWDRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNCHEQUE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRAWNACCOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCOUNTINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSTRCTNCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSTRCTNCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="COLLREMBK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDRECSID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMM" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMMLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHG" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRELATEDMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mRELATEDMSG" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="RELATEDMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgTIMEIND" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="TIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTIMEIND" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSENDTOPARTY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mSENDTOPARTY" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="SENDTOPARTY" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgBKTOBKOUT" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="BKTOBKOUT" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                       <xsd:element name="MESSAGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="REVERSALMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RELATEDREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININSTRCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININSTRCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPROCESSERR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPROCESSERR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINSWIFTMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSWIFTMSG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="ACCTWITHBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INACCTBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECCORRBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INRECCORRACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INTERMEDBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ININTERMEDACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INSTRUCTEDAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININTERMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTERMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INEXCHRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEFIXING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COVERMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gIN3RDREIMBBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="IN3RDREIMBBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="IN3RDREIMBACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MT103TYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTENDFORMAT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gEXTENDINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="EXTENDINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RATEFIXINGIND" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INWSENDBIC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCHG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCHG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INRECCHG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCHGREQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTSNDCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHGADVICEMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDCOVERID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NETTINGSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUTHDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BKOPERATIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMINFLOWRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PARENTTXNID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ROUNDTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENEFICIARYID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gMSGTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mMSGTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="MSGTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="MSGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSIGNATORY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="SIGNATORY" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CARDNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCARDTXNDETAIL" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CARDTXNDETAIL" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCORDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCORDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCINTMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCINTMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCACCWITBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCACCWITBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCBKTBKIN" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCBKTBKIN" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TFSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUEDRAWN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUECHEQUETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYEENAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKREGISTER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SERIESID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANDEBIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCREDIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANRECCORRBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANINTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANORDCUSTACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCHARGESACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BICIBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBICIBANBENNAME" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BICIBANBENNAME" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BICIBANBENCITY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED7" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED6" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED5" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED4" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED3" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED2" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED1" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gSTMTNOS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="STMTNOS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gOVERRIDE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="OVERRIDE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RECORDSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INPUTTER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DATETIME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUTHORISER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEPTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITORCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITDATETIME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOANTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCONID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LASTVERSION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCUSTID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUPPLIER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATUNIQUEID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="REASON" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BCSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUECOLLID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVECHQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MGRCHQNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVINGBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ALTREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDHOLDERNAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPEMPLOYER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPKEY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CPRNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMENTOPTION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BALAFTTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMTERMID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BINNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PYMTSTOPTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUANCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBAN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COLLBRNCH" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTCOMMENTS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gCR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMGENMAPID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATSEQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                  </xsd:sequence>
+                  <xsd:attribute name="id" type="xsd:string"/>
+               </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="Inward_102_DD_DNS_Req" minOccurs="0">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="TRANSACTIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTDR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INDEBITVDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRENCYMKTCR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TREASURYRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NEGDEALERREFNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROCESSINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gORDERINGCUST" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGCUST" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGCUS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGCUS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gORDERINGBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINORDERINGBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INORDERINGBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBENBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBENBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHEQUENUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gPAYMENTDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="PAYMENTDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPAYDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPAYDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BCBANKSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVERBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRECCORRBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="RECCORRBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTERMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gININTMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="MAILING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INBENOURCHARGES" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGESACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGECOMDISPLAY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COMMISSIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCOMMISSIONTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCOMMISSIONTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="COMMISSIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="COMMISSIONFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CHARGECODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCHARGETYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mCHARGETYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="CHARGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="CHARGEFOR" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CUSTOMERSPREAD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BASECURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTRECUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROFITCENTREDEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNTODEPT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PRIORITYTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBKTOBKINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINBKTOBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INBKTOBKINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="EXPOSUREDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="FEDFUNDS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="POSITIONTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NOOFBATCHITEMS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gFREETEXTMSGTO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="FREETEXTMSGTO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gMESSAGE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="MESSAGE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gTAXTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mTAXTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="TAXTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="TAXAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="AMOUNTDEBITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMOUNTCREDITED" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALCHARGEAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTALTAXAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTOMERRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINRECCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INRECCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INWARDPAYTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCORRBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCORRBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TELEXFROMCUST" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYINREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDELIVERYOUTREF" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DELIVERYOUTREF" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CREDITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCOMPCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DELIVERYMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCTWITHBKACNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTDEBITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCAMTCREDITED" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCTOTTAXAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCALCHARGEAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOCPOSCHGSAMT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MKTGEXCHPROFIT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEINPUTMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTGROUPLEVEL" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SENDPAYMENTYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRADVICEREQDYN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEALMARKET" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHARGEDCUSTOMER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINREASONOVE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INREASONOVE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DEALERDESK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECALCFWDRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RETURNCHEQUE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DRAWNACCOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCOUNTINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSTRCTNCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSTRCTNCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="COLLREMBK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDRECSID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMM" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCOMMLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHG" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGLCL" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gRELATEDMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mRELATEDMSG" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="RELATEDMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgTIMEIND" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="TIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTIMEIND" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTIMEIND" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSENDTOPARTY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mSENDTOPARTY" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="SENDTOPARTY" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="sgBKTOBKOUT" minOccurs="0">
+                                          <xsd:complexType>
+                                             <xsd:sequence>
+                                                <xsd:element name="BKTOBKOUT" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                                             </xsd:sequence>
+                                             <xsd:attribute name="sg" type="xsd:positiveInteger"/>
+                                          </xsd:complexType>
+                                       </xsd:element>
+                                       <xsd:element name="MESSAGETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="REVERSALMKR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RELATEDREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININSTRCODE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININSTRCODE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINPROCESSERR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INPROCESSERR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINSWIFTMSG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSWIFTMSG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="ACCTWITHBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INACCTBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECCORRBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INRECCORRACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INTERMEDBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ININTERMEDACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INSTRUCTEDAMT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gININTERMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ININTERMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INEXCHRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RATEFIXING" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COVERMETHOD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gIN3RDREIMBBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="IN3RDREIMBBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="IN3RDREIMBACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MT103TYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTENDFORMAT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gEXTENDINFO" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="EXTENDINFO" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RATEFIXINGIND" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INWSENDBIC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gINSENDCHG" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INSENDCHG" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="INRECCHG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCHGREQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTRECCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TOTSNDCHGCRCCY" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHGADVICEMSG" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXPECTEDCOVERID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="NETTINGSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUTHDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BKOPERATIONCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AMINFLOWRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PARENTTXNID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ROUNDTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BENEFICIARYID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gMSGTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="mMSGTYPE" minOccurs="0" maxOccurs="unbounded">
+                                 <xsd:complexType>
+                                    <xsd:sequence>
+                                       <xsd:element name="MSGTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                                       <xsd:element name="MSGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                                    </xsd:sequence>
+                                    <xsd:attribute name="m" type="xsd:positiveInteger"/>
+                                 </xsd:complexType>
+                              </xsd:element>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gSIGNATORY" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="SIGNATORY" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CARDNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gCARDTXNDETAIL" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CARDTXNDETAIL" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCORDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCORDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCINTMEDBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCINTMEDBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCACCWITBK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCACCWITBK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINCBKTBKIN" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INCBKTBKIN" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="TFSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUEDRAWN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUECHEQUETYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYEENAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="STOCKREGISTER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="SERIESID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INORDCUSTACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANDEBIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCREDIT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANRECCORRBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANINTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANORDCUSTACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBANCHARGESACCT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BICIBANBEN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBICIBANBENNAME" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BICIBANBENNAME" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BICIBANBENCITY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED7" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED6" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED5" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED4" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED3" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED2" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RESERVED1" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gSTMTNOS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="STMTNOS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gOVERRIDE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="OVERRIDE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="RECORDSTATUS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CURRNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INPUTTER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DATETIME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUTHORISER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEPTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITORCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="AUDITDATETIME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LOANTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCONID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="LASTVERSION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISCUSTID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUPPLIER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATUNIQUEID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="REASON" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BCSORTCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CHEQUECOLLID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVECHQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="MGRCHQNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="RECEIVINGBANK" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ALTREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CARDHOLDERNAME" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPEMPLOYER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="QPKEY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CPRNUMBER" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSAMOUNT" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PAYMENTOPTION" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TRANSREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BALAFTTXN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMTERMID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="BINNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PYMTSTOPTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ISSUANCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="IBAN" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="COLLBRNCH" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTCOMMENTS" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gDR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="DRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gCR.TRN.NAR" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="CRTRNNAR" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="DRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CRCHGNAR" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATAUTHCODE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATMGENMAPID" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ATSEQID" type="xsd:string" nillable="true" minOccurs="0"/>
+                  </xsd:sequence>
+                  <xsd:attribute name="id" type="xsd:string"/>
+               </xsd:complexType>
+            </xsd:element>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+   <xsd:element name="Inward_Resp">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="Transaction_FT" type="xsd:string"/>
+            <xsd:element name="Transaction_Status" type="xsd:string"/>
+            <xsd:element name="Transaction_Details" maxOccurs="unbounded">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="Transaction_Message" type="xsd:string"/>
+                  </xsd:sequence>
+               </xsd:complexType>
+            </xsd:element>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+</xsd:schema>

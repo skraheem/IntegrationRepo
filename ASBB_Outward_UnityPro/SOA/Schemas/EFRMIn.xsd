@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+   <xs:element name="root">
+      <xs:complexType>
+         <xs:sequence>
+            <xs:element type="xs:string" name="ACCTWITHBANK" maxOccurs="unbounded" minOccurs="0"/>
+            <xs:element type="xs:string" name="BENACCTNO"/>
+            <xs:element type="xs:string" name="BENBANK" maxOccurs="unbounded" minOccurs="0"/>
+            <xs:element type="xs:string" name="BENCUSTOMER" maxOccurs="unbounded" minOccurs="0"/>
+            <xs:element type="xs:string" name="CREDITACCTNO"/>
+            <xs:element type="xs:float" name="CREDITAMOUNT"/>
+            <xs:element type="xs:string" name="CREDITCURRENCY"/>
+            <xs:element type="xs:string" name="CREDITTHEIRREF"/>
+            <xs:element type="xs:date" name="CREDITVALUEDATE"/>
+            <xs:element type="xs:string" name="DEBITACCTNO"/>
+            <xs:element type="xs:float" name="DEBITAMOUNT"/>
+            <xs:element type="xs:string" name="DEBITCURRENCY"/>
+            <xs:element type="xs:string" name="DEBITTHEIRREF"/>
+            <xs:element type="xs:date" name="DEBITVALUEDATE"/>
+            <xs:element type="xs:string" name="EFTSID"/>
+            <xs:element type="xs:string" name="EXTREF"/>
+            <xs:element type="xs:string" name="MESSAGE"/>
+            <xs:element type="xs:string" name="ORDERINGBANK" maxOccurs="unbounded" minOccurs="0"/>
+            <xs:element type="xs:string" name="ORDERINGCUST" maxOccurs="unbounded" minOccurs="0"/>
+            <xs:element type="xs:string" name="OURCHARGES"/>
+            <xs:element type="xs:date" name="PROCESSINGDATE"/>
+            <xs:element type="xs:string" name="SOURCECHANNEL"/>
+            <xs:element type="xs:string" name="STATUS"/>
+            <xs:element type="xs:string" name="TRANSACTIONFLOW"/>
+            <xs:element type="xs:string" name="TRANSACTIONID"/>
+            <xs:element type="xs:string" name="TRANSACTIONTYPE"/>
+            <xs:element type="xs:string" name="TWSID"/>
+            <xs:element name="gPAYMENTDETAILS">
+               <xs:complexType>
+                  <xs:sequence>
+                     <xs:element type="xs:string" name="PAYMENTDETAILS" maxOccurs="unbounded" minOccurs="0"/>
+                  </xs:sequence>
+               </xs:complexType>
+            </xs:element>
+         </xs:sequence>
+      </xs:complexType>
+   </xs:element>
+</xs:schema>

@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Faults>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_Salary_FT']</loc>
+      <line>102</line>
+      <col>94</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_Salary_FT":"{http://temenos.com/TWS_EFTS_SALARY}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_Salary_FT']</loc>
+      <line>102</line>
+      <col>94</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_Salary_FT":"{http://temenos.com/TWS_EFTS_SALARY}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_SD_FT']</loc>
+      <line>111</line>
+      <col>97</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_SD_FT":"{http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_SIN}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_SD_FT']</loc>
+      <line>111</line>
+      <col>97</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_SD_FT":"{http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_SIN}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_BillPay_FT']</loc>
+      <line>128</line>
+      <col>102</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_BillPay_FT":"{http://temenos.com/TWS.EFTSFTBP}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_BillPay_FT']</loc>
+      <line>128</line>
+      <col>102</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_BillPay_FT":"{http://temenos.com/TWS.EFTSFTBP}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_SD_Batch']</loc>
+      <line>137</line>
+      <col>104</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_SD_Batch":"{http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_BAT}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_SD_Batch']</loc>
+      <line>137</line>
+      <col>104</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_SD_Batch":"{http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_BAT}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_Sal_Revers']</loc>
+      <line>146</line>
+      <col>98</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_Sal_Revers":"{http://temenos.com/TWS_EFTS_SAL_RET}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Outward_Sal_Revers']</loc>
+      <line>146</line>
+      <col>98</col>
+      <file>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\Application10\ASBB_Outward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Outward_Sal_Revers":"{http://temenos.com/TWS_EFTS_SAL_RET}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+</Faults>

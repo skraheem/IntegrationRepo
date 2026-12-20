@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.BMIOutward.org" targetNamespace="http://www.BMIOutward.org" elementFormDefault="qualified">
+   <xsd:element name="BMI_Outward">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="BMIOutward_Req" type="BMIOutwardReq"/>
+            <xsd:element name="BMIOutward_Resp" type="BMIOutwardRes"/>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+   <xsd:complexType name="BMIOutwardReq">
+      <xsd:sequence>
+         <xsd:element ref="BMIOutward_Req"/>
+         <xsd:element name="Target" type="xsd:string"/>
+         <xsd:element name="UNIQUE_ID" type="xsd:string"/>
+      </xsd:sequence>
+   </xsd:complexType>
+   <xsd:complexType name="BMIOutwardRes">
+      <xsd:sequence>
+         <xsd:element ref="BMIOutward_Resp"/>
+      </xsd:sequence>
+   </xsd:complexType>
+   <xsd:element name="BMIOutward_Req">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="headers" maxOccurs="1">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="password" type="xsd:string"/>
+                     <xsd:element name="userName" type="xsd:string"/>
+                     <xsd:element name="messagePort" type="xsd:string"/>
+                     <xsd:element name="company" type="xsd:string"/>
+                  </xsd:sequence>
+               </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="Outward_103_FT_Rec" minOccurs="0">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="DEBITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="DEBITTHEIRREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITCURRENCY" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITAMOUNT" type="xsd:decimal" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CREDITVALUEDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="TREASURYRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="PROCESSINGDATE" type="xsd:date" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gORDERINGCUST" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGCUST" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gORDERINGBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ORDERINGBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gACCTWITHBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="ACCTWITHBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="BENACCTNO" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gBENCUSTOMER" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="BENCUSTOMER" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gPAYMENTDETAILS" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="PAYMENTDETAILS" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gINTERMEDBANK" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="INTERMEDBANK" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="gCOMMISSIONTYPE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="COMMISSIONTYPE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="CUSTOMERSPREAD" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="CUSTOMERRATE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ACCTWITHBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="INTERMEDBANKACC" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="ROUNDTYPE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="gOVERRIDE" minOccurs="0">
+                        <xsd:complexType>
+                           <xsd:sequence>
+                              <xsd:element name="OVERRIDE" type="xsd:string" nillable="true" minOccurs="0" maxOccurs="unbounded"/>
+                           </xsd:sequence>
+                           <xsd:attribute name="g" type="xsd:positiveInteger"/>
+                        </xsd:complexType>
+                     </xsd:element>
+                     <xsd:element name="ALTREFERENCE" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="EXTREF" type="xsd:string" nillable="true" minOccurs="0"/>
+                  </xsd:sequence>
+                  <xsd:attribute name="id" type="xsd:string"/>
+               </xsd:complexType>
+            </xsd:element>
+            <xsd:element name="T24_Outward_Teller_Req" minOccurs="0">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="T24_String" type="xsd:string" nillable="true" minOccurs="0"/>
+                     <xsd:element name="FT_Number" type="xsd:string" nillable="true"/>
+                     <xsd:element name="DelveryAddress" type="xsd:string" nillable="true"/>
+                     <xsd:element name="CreditCurrency" type="xsd:string" nillable="true"/>
+                     <xsd:element name="CreditAmount" type="xsd:string" nillable="true"/>
+                     <xsd:element name="DebitAccountNumber" type="xsd:string" nillable="true"/>
+                     <xsd:element name="BenCustName" type="xsd:string" nillable="true"/>
+                     <xsd:element name="BenCustIBAN" type="xsd:string" nillable="true"/>
+                     <xsd:element name="PaymentDetails" type="xsd:string" nillable="true"/>
+                     <xsd:element name="ServiceType" type="xsd:string" nillable="true"/>
+                     <xsd:element name="ValueDate" type="xsd:string" nillable="true"/>
+                     <xsd:element name="AcctWithIns" type="xsd:string" nillable="true"/>
+                     <xsd:element name="OrderingCustName" type="xsd:string" nillable="true"/>
+                     <xsd:element name="MobileNo" type="xsd:string" nillable="true"/>
+                  </xsd:sequence>
+               </xsd:complexType>
+            </xsd:element>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+   <xsd:element name="BMIOutward_Resp">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="Transaction_FT" type="xsd:string"/>
+            <xsd:element name="Transaction_Status" type="xsd:string"/>
+            <xsd:element name="Transaction_Details" maxOccurs="unbounded">
+               <xsd:complexType>
+                  <xsd:sequence>
+                     <xsd:element name="Transaction_Message" type="xsd:string"/>
+                  </xsd:sequence>
+               </xsd:complexType>
+            </xsd:element>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+</xsd:schema>

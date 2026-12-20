@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dgm:gDiagram xmlns:dgm="http://xmlns.oracle.com/sca/soadgm">
+    <dgm:gService name="ASBB_eftspro_inward_Med1_ep">
+        <dgm:body borderWidth="2" arcRad="20" X="21" Y="274" width="137" height="84">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="11" Y="267" width="156" height="98">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:outputPort name="ASBB_eftspro_inward_Med1_ep" X="127" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med1#wsdl.interface(execute_ptt)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="20" Y="4" width="20" height="20"/>
+        <dgm:operations>
+            <dgm:item>execute</dgm:item>
+        </dgm:operations>
+    </dgm:gService>
+    <dgm:gReference name="T24_Inward_Batch_FT">
+        <dgm:body borderWidth="2" arcRad="20" X="836" Y="114" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="826" Y="107" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Inward_Batch_FT" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS_CREATE_FTEFTSINWBATCH#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Inward_INAU_FT">
+        <dgm:body borderWidth="2" arcRad="20" X="836" Y="26" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="826" Y="19" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Inward_INAU_FT" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/EFTSMBINWARD#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Inward_DD">
+        <dgm:body borderWidth="2" arcRad="20" X="836" Y="202" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="826" Y="195" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Inward_DD" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/EFTSMT104NRTPMT#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Inward_DD_DNS">
+        <dgm:body borderWidth="2" arcRad="20" X="836" Y="290" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="826" Y="283" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Inward_DD_DNS" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="EFRMSend">
+        <dgm:body borderWidth="2" arcRad="20" X="836" Y="378" width="136" height="84">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="826" Y="371" width="156" height="98">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="EFRMSend" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/Application8/ASBB_Inward_UnityPro/EFRMSend#wsdl.interface(EFRMSend_ptt)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/RestAdapterService20x20px.png" X="27" Y="4" width="20" height="20"/>
+        <dgm:operations>
+            <dgm:item>send</dgm:item>
+        </dgm:operations>
+    </dgm:gReference>
+    <dgm:gComponent name="ASBB_eftspro_inward_SynchBPEL">
+        <dgm:body borderWidth="2" arcRad="20" X="424" Y="259" width="130" height="86">
+            <dgm:borderColor r="69" g="113" b="140"/>
+            <dgm:lightBgColor r="166" g="208" b="230"/>
+            <dgm:darkBgColor r="99" g="162" b="201"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="414" Y="252" width="150" height="102">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="asbb_eftspro_inward_synchbpel_client" X="-10" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL#wsdl.interface(ASBB_eftspro_inward_SynchBPEL)"/>
+        <dgm:outputPort name="ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2" X="120" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med2#wsdl.interface(execute_ptt)"/>
+        <dgm:outputPort name="EFRMSend" X="120" Y="40" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/Application8/ASBB_Inward_UnityPro/EFRMSend#wsdl.interface(EFRMSend_ptt)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/bpel/shared/plugins/resources/images/soa/process_20x20.png" X="10" Y="4" width="20" height="20"/>
+    </dgm:gComponent>
+    <dgm:gComponent name="ASBB_eftspro_inward_Med1">
+        <dgm:body borderWidth="2" arcRad="20" X="226" Y="259" width="130" height="61">
+            <dgm:borderColor r="128" g="92" b="148"/>
+            <dgm:lightBgColor r="208" g="169" b="227"/>
+            <dgm:darkBgColor r="183" g="132" b="212"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="216" Y="252" width="150" height="77">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="ASBB_eftspro_inward_Med1" X="-10" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med1#wsdl.interface(execute_ptt)"/>
+        <dgm:outputPort name="ASBB_eftspro_inward_SynchBPEL.asbb_eftspro_inward_synchbpel_client" X="120" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL#wsdl.interface(ASBB_eftspro_inward_SynchBPEL)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/mediator/resource/image/mediator_20x20.png" X="10" Y="4" width="20" height="20"/>
+    </dgm:gComponent>
+    <dgm:gComponent name="ASBB_eftspro_inward_Med2">
+        <dgm:body borderWidth="2" arcRad="20" X="623" Y="117" width="130" height="136">
+            <dgm:borderColor r="128" g="92" b="148"/>
+            <dgm:lightBgColor r="208" g="169" b="227"/>
+            <dgm:darkBgColor r="183" g="132" b="212"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="613" Y="110" width="150" height="152">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="ASBB_eftspro_inward_Med2" X="-10" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med2#wsdl.interface(execute_ptt)"/>
+        <dgm:outputPort name="T24_Inward_INAU_FT" X="120" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/EFTSMBINWARD#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="T24_Inward_Batch_FT" X="120" Y="40" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS_CREATE_FTEFTSINWBATCH#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="T24_Inward_DD" X="120" Y="65" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/EFTSMT104NRTPMT#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="T24_Inward_DD_DNS" X="120" Y="90" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/mediator/resource/image/mediator_20x20.png" X="10" Y="4" width="20" height="20"/>
+    </dgm:gComponent>
+    <dgm:gWireLink source="ASBB_eftspro_inward_Med1_ep" target="ASBB_eftspro_inward_Med1/ASBB_eftspro_inward_Med1" width="2">
+        <dgm:gSegment X1="168" Y1="284" X2="216" Y2="284"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_Med1/ASBB_eftspro_inward_SynchBPEL.asbb_eftspro_inward_synchbpel_client" target="ASBB_eftspro_inward_SynchBPEL/asbb_eftspro_inward_synchbpel_client" width="2">
+        <dgm:gSegment X1="366" Y1="284" X2="414" Y2="284"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_Med2/T24_Inward_INAU_FT" target="T24_Inward_INAU_FT" width="2">
+        <dgm:gSegment X1="763" Y1="142" X2="787" Y2="142"/>
+        <dgm:gSegment X1="787" Y1="142" X2="787" Y2="36"/>
+        <dgm:gSegment X1="787" Y1="36" X2="826" Y2="36"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_SynchBPEL/ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2" target="ASBB_eftspro_inward_Med2/ASBB_eftspro_inward_Med2" width="2">
+        <dgm:gSegment X1="564" Y1="284" X2="589" Y2="284"/>
+        <dgm:gSegment X1="589" Y1="284" X2="589" Y2="142"/>
+        <dgm:gSegment X1="589" Y1="142" X2="613" Y2="142"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_Med2/T24_Inward_Batch_FT" target="T24_Inward_Batch_FT" width="2">
+        <dgm:gSegment X1="763" Y1="167" X2="802" Y2="167"/>
+        <dgm:gSegment X1="802" Y1="167" X2="802" Y2="124"/>
+        <dgm:gSegment X1="802" Y1="124" X2="826" Y2="124"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_Med2/T24_Inward_DD_DNS" target="T24_Inward_DD_DNS" width="2">
+        <dgm:gSegment X1="763" Y1="217" X2="787" Y2="217"/>
+        <dgm:gSegment X1="787" Y1="217" X2="787" Y2="300"/>
+        <dgm:gSegment X1="787" Y1="300" X2="826" Y2="300"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_Med2/T24_Inward_DD" target="T24_Inward_DD" width="2">
+        <dgm:gSegment X1="763" Y1="192" X2="802" Y2="192"/>
+        <dgm:gSegment X1="802" Y1="192" X2="802" Y2="212"/>
+        <dgm:gSegment X1="802" Y1="212" X2="826" Y2="212"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_eftspro_inward_SynchBPEL/EFRMSend" target="EFRMSend" width="2">
+        <dgm:gSegment X1="564" Y1="309" X2="589" Y2="309"/>
+        <dgm:gSegment X1="589" Y1="309" X2="589" Y2="388"/>
+        <dgm:gSegment X1="589" Y1="388" X2="826" Y2="388"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+</dgm:gDiagram>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Mediator name="ASBB_eftspro_inward_Med1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" wsdlTargetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med1" xmlns="http://xmlns.oracle.com/sca/1.0/mediator">
+   <operation name="execute" deliveryPolicy="AllOrNothing" priority="4" validateSchema="false">
+      <switch>
+         <case executionType="sequential" name="ASBB_eftspro_inward_SynchBPEL.asbb_eftspro_inward_synchbpel_client.process">
+            <action>
+               <transform>
+                  <part name="$out.payload" function="xslt(../Transformations/EFTSInward_To_EFTSInward_Inp_Med1.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="ASBB_eftspro_inward_SynchBPEL.asbb_eftspro_inward_synchbpel_client" operation="process">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/EFTSInward_To_EFTSInward_Reply.xsl, $in.payload)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+      </switch>
+   </operation>
+</Mediator>

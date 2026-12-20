@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Mediator name="ASBB_Outward_FT_Med1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" wsdlTargetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_FT_Med1" xmlns="http://xmlns.oracle.com/sca/1.0/mediator">
+   <operation name="execute" deliveryPolicy="AllOrNothing" priority="4" validateSchema="false">
+      <switch>
+         <case executionType="sequential" name="ASBB_Outward_BPELSynch.asbb_outward_bpelsynch_client.process">
+            <action>
+               <transform>
+                  <part name="$out.payload" function="xslt(../Transformations/BMI_Outward_To_BMI_Outward_Inp_Med1.xsl, $in.request)"/>
+               </transform>
+               <invoke reference="ASBB_Outward_BPELSynch.asbb_outward_bpelsynch_client" operation="process">
+                  <onReply>
+                     <transform>
+                        <part name="$out.reply" function="xslt(../Transformations/BMI_Outward_To_BMI_Outward_Reply_Med1.xsl, $in.payload)"/>
+                     </transform>
+                     <reply/>
+                  </onReply>
+               </invoke>
+            </action>
+         </case>
+      </switch>
+   </operation>
+</Mediator>

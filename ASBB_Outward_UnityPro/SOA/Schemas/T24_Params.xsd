@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='windows-1252'?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.T24_Params.bmibank.com" targetNamespace="http://www.T24_Params.bmibank.com" elementFormDefault="qualified">
+   <xsd:element name="T24_ParamsList">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="FT_Number" type="xsd:string" nillable="true"/>
+            <xsd:element name="DelveryAddress" type="xsd:string" nillable="true"/>
+            <xsd:element name="CreditCurrency" type="xsd:string" nillable="true"/>
+            <xsd:element name="CreditAmount" type="xsd:string" nillable="true"/>
+            <xsd:element name="DebitAccountNumber" type="xsd:string" nillable="true"/>
+            <xsd:element name="BenCustName" type="xsd:string" nillable="true"/>
+            <xsd:element name="BenCustIBAN" type="xsd:string" nillable="true"/>
+            <xsd:element name="PaymentDetails" type="xsd:string" nillable="true"/>
+            <xsd:element name="EndingTag" type="xsd:string" nillable="true"/>
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+</xsd:schema>

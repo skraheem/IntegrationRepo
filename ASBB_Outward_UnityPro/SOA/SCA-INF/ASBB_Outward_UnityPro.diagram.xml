@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dgm:gDiagram xmlns:dgm="http://xmlns.oracle.com/sca/soadgm">
+    <dgm:gService name="ASBB_Outward_FT_Med1_ep">
+        <dgm:body borderWidth="2" arcRad="20" X="21" Y="406" width="137" height="84">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="11" Y="399" width="156" height="98">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:outputPort name="ASBB_Outward_FT_Med1_ep" X="127" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_FT_Med1#wsdl.interface(execute_ptt)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="20" Y="4" width="20" height="20"/>
+        <dgm:operations>
+            <dgm:item>execute</dgm:item>
+        </dgm:operations>
+    </dgm:gService>
+    <dgm:gReference name="T24_Outward_Salary_FT">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="202" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="195" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Outward_Salary_FT" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS_EFTS_SALARY#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Outward_SD_FT">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="378" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="371" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Outward_SD_FT" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_SIN#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="Unity_Outward_FT">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="290" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="283" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="Unity_Outward_FT" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://unityservices.unityinfotech.com/FinRequest/#wsdl.interface(EFTSService)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Outward_BillPay_FT">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="114" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="107" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Outward_BillPay_FT" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS.EFTSFTBP#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="Push_EFRM">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="554" width="136" height="84">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="547" width="156" height="98">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="Push_EFRM" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/Application8/ASBB_Outward_UnityPro/Push_EFRM#wsdl.interface(Push_EFRM_ptt)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/RestAdapterService20x20px.png" X="27" Y="4" width="20" height="20"/>
+        <dgm:operations>
+            <dgm:item>send</dgm:item>
+        </dgm:operations>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Outward_SD_Batch">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="466" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="459" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Outward_SD_Batch" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_BAT#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gReference name="T24_Outward_Sal_Revers">
+        <dgm:body borderWidth="2" arcRad="20" X="1128" Y="26" width="136" height="54">
+            <dgm:borderColor r="153" g="153" b="153"/>
+            <dgm:bgColor r="255" g="255" b="255"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="1118" Y="19" width="156" height="68">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="T24_Outward_Sal_Revers" X="-10" Y="0" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS_EFTS_SAL_RET#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/adapters/designtime/adapter/images/soap_service_20x20.png" X="14" Y="4" width="20" height="20"/>
+        <dgm:operations/>
+    </dgm:gReference>
+    <dgm:gComponent name="ASBB_Outward_FT_Med1">
+        <dgm:body borderWidth="2" arcRad="20" X="303" Y="391" width="130" height="61">
+            <dgm:borderColor r="128" g="92" b="148"/>
+            <dgm:lightBgColor r="208" g="169" b="227"/>
+            <dgm:darkBgColor r="183" g="132" b="212"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="293" Y="384" width="150" height="77">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="ASBB_Outward_FT_Med1" X="-10" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_FT_Med1#wsdl.interface(execute_ptt)"/>
+        <dgm:outputPort name="ASBB_Outward_BPELSynch.asbb_outward_bpelsynch_client" X="120" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_BPELSynch#wsdl.interface(ASBB_Outward_BPELSynch)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/mediator/resource/image/mediator_20x20.png" X="10" Y="4" width="20" height="20"/>
+    </dgm:gComponent>
+    <dgm:gComponent name="ASBB_Outward_BPELSynch">
+        <dgm:body borderWidth="2" arcRad="20" X="578" Y="391" width="130" height="86">
+            <dgm:borderColor r="69" g="113" b="140"/>
+            <dgm:lightBgColor r="166" g="208" b="230"/>
+            <dgm:darkBgColor r="99" g="162" b="201"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="568" Y="384" width="150" height="102">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="asbb_outward_bpelsynch_client" X="-10" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_BPELSynch#wsdl.interface(ASBB_Outward_BPELSynch)"/>
+        <dgm:outputPort name="ASBB_Outward_Med2.ASBB_Outward_Med2" X="120" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_Med2#wsdl.interface(execute_ptt)"/>
+        <dgm:outputPort name="Push_EFRM" X="120" Y="40" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/Application8/ASBB_Outward_UnityPro/Push_EFRM#wsdl.interface(Push_EFRM_ptt)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/bpel/shared/plugins/resources/images/soa/process_20x20.png" X="10" Y="4" width="20" height="20"/>
+    </dgm:gComponent>
+    <dgm:gComponent name="ASBB_Outward_Med2">
+        <dgm:body borderWidth="2" arcRad="20" X="853" Y="180" width="130" height="186">
+            <dgm:borderColor r="128" g="92" b="148"/>
+            <dgm:lightBgColor r="208" g="169" b="227"/>
+            <dgm:darkBgColor r="183" g="132" b="212"/>
+        </dgm:body>
+        <dgm:shadow arcRad="20" X="843" Y="173" width="150" height="202">
+            <dgm:bgColor r="196" g="228" b="240"/>
+        </dgm:shadow>
+        <dgm:inputPort name="ASBB_Outward_Med2" X="-10" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_Med2#wsdl.interface(execute_ptt)"/>
+        <dgm:outputPort name="T24_Outward_Sal_Revers" X="120" Y="15" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS_EFTS_SAL_RET#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="T24_Outward_BillPay_FT" X="120" Y="40" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS.EFTSFTBP#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="T24_Outward_Salary_FT" X="120" Y="65" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/TWS_EFTS_SALARY#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="Unity_Outward_FT" X="120" Y="90" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://unityservices.unityinfotech.com/FinRequest/#wsdl.interface(EFTSService)"/>
+        <dgm:outputPort name="T24_Outward_SD_FT" X="120" Y="115" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_SIN#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:outputPort name="T24_Outward_SD_Batch" X="120" Y="140" diameter="20" imageURI="oracle/tip/tools/ide/fabric/resource/image/visuals_rd1/servicereference.png" interface="http://temenos.com/ALS_FUNDS_TRANSFER_EFTS_OUT_BAT#wsdl.interface(T24WebServicesImpl)"/>
+        <dgm:nodeIcon URI="/oracle/tip/tools/ide/mediator/resource/image/mediator_20x20.png" X="10" Y="4" width="20" height="20"/>
+    </dgm:gComponent>
+    <dgm:gWireLink source="ASBB_Outward_Med2/T24_Outward_BillPay_FT" target="T24_Outward_BillPay_FT" width="2">
+        <dgm:gSegment X1="993" Y1="230" X2="1032" Y2="230"/>
+        <dgm:gSegment X1="1032" Y1="230" X2="1032" Y2="124"/>
+        <dgm:gSegment X1="1032" Y1="124" X2="1118" Y2="124"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_FT_Med1_ep" target="ASBB_Outward_FT_Med1/ASBB_Outward_FT_Med1" width="2">
+        <dgm:gSegment X1="168" Y1="416" X2="293" Y2="416"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_BPELSynch/ASBB_Outward_Med2.ASBB_Outward_Med2" target="ASBB_Outward_Med2/ASBB_Outward_Med2" width="2">
+        <dgm:gSegment X1="718" Y1="416" X2="742" Y2="416"/>
+        <dgm:gSegment X1="742" Y1="416" X2="742" Y2="205"/>
+        <dgm:gSegment X1="742" Y1="205" X2="843" Y2="205"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_Med2/T24_Outward_Sal_Revers" target="T24_Outward_Sal_Revers" width="2">
+        <dgm:gSegment X1="993" Y1="205" X2="1017" Y2="205"/>
+        <dgm:gSegment X1="1017" Y1="205" X2="1017" Y2="36"/>
+        <dgm:gSegment X1="1017" Y1="36" X2="1118" Y2="36"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_FT_Med1/ASBB_Outward_BPELSynch.asbb_outward_bpelsynch_client" target="ASBB_Outward_BPELSynch/asbb_outward_bpelsynch_client" width="2">
+        <dgm:gSegment X1="443" Y1="416" X2="568" Y2="416"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_Med2/T24_Outward_Salary_FT" target="T24_Outward_Salary_FT" width="2">
+        <dgm:gSegment X1="993" Y1="255" X2="1047" Y2="255"/>
+        <dgm:gSegment X1="1047" Y1="255" X2="1047" Y2="212"/>
+        <dgm:gSegment X1="1047" Y1="212" X2="1118" Y2="212"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_Med2/T24_Outward_SD_FT" target="T24_Outward_SD_FT" width="2">
+        <dgm:gSegment X1="993" Y1="305" X2="1032" Y2="305"/>
+        <dgm:gSegment X1="1032" Y1="305" X2="1032" Y2="388"/>
+        <dgm:gSegment X1="1032" Y1="388" X2="1118" Y2="388"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_Med2/Unity_Outward_FT" target="Unity_Outward_FT" width="2">
+        <dgm:gSegment X1="993" Y1="280" X2="1047" Y2="280"/>
+        <dgm:gSegment X1="1047" Y1="280" X2="1047" Y2="300"/>
+        <dgm:gSegment X1="1047" Y1="300" X2="1118" Y2="300"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_BPELSynch/Push_EFRM" target="Push_EFRM" width="2">
+        <dgm:gSegment X1="718" Y1="441" X2="742" Y2="441"/>
+        <dgm:gSegment X1="742" Y1="441" X2="742" Y2="564"/>
+        <dgm:gSegment X1="742" Y1="564" X2="1118" Y2="564"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+    <dgm:gWireLink source="ASBB_Outward_Med2/T24_Outward_SD_Batch" target="T24_Outward_SD_Batch" width="2">
+        <dgm:gSegment X1="993" Y1="330" X2="1017" Y2="330"/>
+        <dgm:gSegment X1="1017" Y1="330" X2="1017" Y2="476"/>
+        <dgm:gSegment X1="1017" Y1="476" X2="1118" Y2="476"/>
+        <dgm:baseColor r="153" g="153" b="153"/>
+        <dgm:selectedColor r="49" g="106" b="196"/>
+    </dgm:gWireLink>
+</dgm:gDiagram>

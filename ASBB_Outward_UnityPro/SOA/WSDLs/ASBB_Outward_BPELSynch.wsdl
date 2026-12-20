@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wsdl:definitions name="ASBB_Outward_BPELSynch" targetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_BPELSynch" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:client="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Outward_UnityPro/ASBB_Outward_BPELSynch" xmlns:ns1="http://www.BMIOutward.org" xmlns:plnk="http://docs.oasis-open.org/wsbpel/2.0/plnktype">
+   <wsdl:types>
+      <schema xmlns="http://www.w3.org/2001/XMLSchema">
+         <import namespace="http://www.BMIOutward.org" schemaLocation="../Schemas/BMI_Outward_ReqRes.xsd"/>
+      </schema>
+   </wsdl:types>
+   <wsdl:message name="ASBB_Outward_BPELSynchRequestMessage">
+      <wsdl:part name="payload" element="ns1:BMI_Outward"/>
+   </wsdl:message>
+   <wsdl:message name="ASBB_Outward_BPELSynchResponseMessage">
+      <wsdl:part name="payload" element="ns1:BMI_Outward"/>
+   </wsdl:message>
+   <wsdl:portType name="ASBB_Outward_BPELSynch">
+      <wsdl:operation name="process">
+         <wsdl:input message="client:ASBB_Outward_BPELSynchRequestMessage"/>
+         <wsdl:output message="client:ASBB_Outward_BPELSynchResponseMessage"/>
+      </wsdl:operation>
+   </wsdl:portType>
+   <plnk:partnerLinkType name="ASBB_Outward_BPELSynch">
+      <plnk:role name="ASBB_Outward_BPELSynchProvider" portType="client:ASBB_Outward_BPELSynch"/>
+   </plnk:partnerLinkType>
+</wsdl:definitions>

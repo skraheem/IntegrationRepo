@@ -1,0 +1,574 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Faults>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:import[@location='oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_EFTS_INWARD_FT.wsdl']</loc>
+      <line>19</line>
+      <col>56</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Load of wsdl "oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_EFTS_INWARD_FT.wsdl" failed</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:import[@location='oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_Inward_Batch_FT.wsdl']</loc>
+      <line>21</line>
+      <col>69</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Load of wsdl "oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_Inward_Batch_FT.wsdl" failed</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:import[@location='oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_104_NRT.wsdl']</loc>
+      <line>23</line>
+      <col>59</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Load of wsdl "oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_104_NRT.wsdl" failed</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:import[@location='oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_FT_Inward.wsdl']</loc>
+      <line>25</line>
+      <col>73</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Load of wsdl "oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_FT_Inward.wsdl" failed</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_Batch_FT']</loc>
+      <line>92</line>
+      <col>99</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/TWS_CREATE_FTEFTSINWBATCH}T24WebServicesImpl" for "T24_Inward_Batch_FT" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_Batch_FT']</loc>
+      <line>92</line>
+      <col>99</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_Batch_FT":"{http://temenos.com/TWS_CREATE_FTEFTSINWBATCH}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_Batch_FT']</loc>
+      <line>92</line>
+      <col>99</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_Batch_FT":"{http://temenos.com/TWS_CREATE_FTEFTSINWBATCH}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_INAU_FT']</loc>
+      <line>102</line>
+      <col>98</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMBINWARD}T24WebServicesImpl" for "T24_Inward_INAU_FT" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_INAU_FT']</loc>
+      <line>102</line>
+      <col>98</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_INAU_FT":"{http://temenos.com/EFTSMBINWARD}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_INAU_FT']</loc>
+      <line>102</line>
+      <col>98</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_INAU_FT":"{http://temenos.com/EFTSMBINWARD}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_DD']</loc>
+      <line>110</line>
+      <col>112</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMT104NRTPMT}T24WebServicesImpl" for "T24_Inward_DD" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_DD']</loc>
+      <line>110</line>
+      <col>112</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_DD":"{http://temenos.com/EFTSMT104NRTPMT}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_DD']</loc>
+      <line>110</line>
+      <col>112</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_DD":"{http://temenos.com/EFTSMT104NRTPMT}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_DD_DNS']</loc>
+      <line>118</line>
+      <col>118</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS}T24WebServicesImpl" for "T24_Inward_DD_DNS" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_DD_DNS']</loc>
+      <line>118</line>
+      <col>118</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_DD_DNS":"{http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/ns:composite/ns:reference[@name='T24_Inward_DD_DNS']</loc>
+      <line>118</line>
+      <col>118</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Failed to Find Binding "T24_Inward_DD_DNS":"{http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS}T24WebServicesImplPort" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:component[@name='ASBB_eftspro_inward_Med2']</loc>
+      <line>67</line>
+      <col>46</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMBINWARD}T24WebServicesImpl" for "T24_Inward_INAU_FT" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:component[@name='ASBB_eftspro_inward_Med2']</loc>
+      <line>67</line>
+      <col>46</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/TWS_CREATE_FTEFTSINWBATCH}T24WebServicesImpl" for "T24_Inward_Batch_FT" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:component[@name='ASBB_eftspro_inward_Med2']</loc>
+      <line>67</line>
+      <col>46</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMT104NRTPMT}T24WebServicesImpl" for "T24_Inward_DD" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:component[@name='ASBB_eftspro_inward_Med2']</loc>
+      <line>67</line>
+      <col>46</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS}T24WebServicesImpl" for "T24_Inward_DD_DNS" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']</loc>
+      <line>32</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Please check import location or element QNames.</fix>
+      <msg>Error in getting XML input stream: oramds:/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_EFTS_INWARD_FT.wsdl: oracle.mds.core.MetadataNotFoundException: MDS-00013: no metadata found for metadata object "/apps/wsdls/T24_ASBB/EFTS/R21/ASBB_T24_EFTS_INWARD_FT.wsdl" 
+MDS-00201: PDocument not found in MetadataStore : [store-type=DefaultMetadataStore lookup-order=Classpath] </msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='import']</loc>
+      <line>34</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check location "../WSDLs/ASBB_eftspro_inward_SynchBPEL.wsdl" and import type "http://schemas.xmlsoap.org/wsdl/"</fix>
+      <msg>Cannot import type "http://schemas.xmlsoap.org/wsdl/" from location "../WSDLs/ASBB_eftspro_inward_SynchBPEL.wsdl"</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='partnerLinks']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='partnerLink'][@name='asbb_eftspro_inward_synchbpel_client']</loc>
+      <line>47</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "client:ASBB_eftspro_inward_SynchBPEL" is resolvable (check imports, value of "partnerLinkType").</fix>
+      <msg>"partnerLinkType" is set to "client:ASBB_eftspro_inward_SynchBPEL" on this &lt;bpel:partnerLink>  but it cannot be resolved (check value of "partnerLinkType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='partnerLinks']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='partnerLink'][@name='ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2']</loc>
+      <line>49</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns1:ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2" is resolvable (check imports, value of "partnerLinkType").</fix>
+      <msg>"partnerLinkType" is set to "ns1:ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2" on this &lt;bpel:partnerLink>  but it cannot be resolved (check value of "partnerLinkType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='partnerLinks']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='partnerLink'][@name='EFRMSend']</loc>
+      <line>50</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns3:EFRMSend" is resolvable (check imports, value of "partnerLinkType").</fix>
+      <msg>"partnerLinkType" is set to "ns3:EFRMSend" on this &lt;bpel:partnerLink>  but it cannot be resolved (check value of "partnerLinkType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variables']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variable'][@name='inputVariable']</loc>
+      <line>61</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "client:ASBB_eftspro_inward_SynchBPELRequestMessage" is resolvable (check imports, value of "messageType").</fix>
+      <msg>"messageType" is set to "client:ASBB_eftspro_inward_SynchBPELRequestMessage" on this &lt;bpel:variable>  but it cannot be resolved (check value of "messageType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variables']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variable'][@name='outputVariable']</loc>
+      <line>64</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "client:ASBB_eftspro_inward_SynchBPELResponseMessage" is resolvable (check imports, value of "messageType").</fix>
+      <msg>"messageType" is set to "client:ASBB_eftspro_inward_SynchBPELResponseMessage" on this &lt;bpel:variable>  but it cannot be resolved (check value of "messageType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variables']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variable'][@name='Inv_efts_Inward_InputVariable']</loc>
+      <line>65</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns1:requestMessage" is resolvable (check imports, value of "messageType").</fix>
+      <msg>"messageType" is set to "ns1:requestMessage" on this &lt;bpel:variable>  but it cannot be resolved (check value of "messageType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variables']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variable'][@name='Inv_efts_Inward_OutputVariable']</loc>
+      <line>66</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns1:replyMessage" is resolvable (check imports, value of "messageType").</fix>
+      <msg>"messageType" is set to "ns1:replyMessage" on this &lt;bpel:variable>  but it cannot be resolved (check value of "messageType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variables']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='variable'][@name='EFRM_In']</loc>
+      <line>67</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns3:send_inputMessage" is resolvable (check imports, value of "messageType").</fix>
+      <msg>"messageType" is set to "ns3:send_inputMessage" on this &lt;bpel:variable>  but it cannot be resolved (check value of "messageType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='receive'][@name='receiveInput']</loc>
+      <line>80</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:partnerLink specified on this activity via attribute "partnerLink" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:receive> refers to a bpel:partnerLink (via the attribute "partnerLink") - this bpel:partnerLink needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='receive'][@name='receiveInput']</loc>
+      <line>80</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "client:ASBB_eftspro_inward_SynchBPEL" is resolvable (check imports, value of "portType").</fix>
+      <msg>"portType" is set to "client:ASBB_eftspro_inward_SynchBPEL" on this &lt;bpel:receive> activity but it cannot be resolved (check value of "portType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='receive'][@name='receiveInput']</loc>
+      <line>80</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this activity via attribute "variable" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:receive> refers to a bpel:variable (via the attribute "variable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='faultHandlers']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='catchAll']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='reply'][@name='ReplyCatchAll']</loc>
+      <line>98</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:partnerLink specified on this activity via attribute "partnerLink" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:reply> refers to a bpel:partnerLink (via the attribute "partnerLink") - this bpel:partnerLink needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='faultHandlers']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='catchAll']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='reply'][@name='ReplyCatchAll']</loc>
+      <line>98</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this activity via attribute "variable" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:reply> refers to a bpel:variable (via the attribute "variable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='faultHandlers']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='catchAll']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='reply'][@name='ReplyCatchAll']</loc>
+      <line>98</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "client:ASBB_eftspro_inward_SynchBPEL" is resolvable (check imports, value of "portType").</fix>
+      <msg>"portType" is set to "client:ASBB_eftspro_inward_SynchBPEL" on this &lt;bpel:reply> activity but it cannot be resolved (check value of "portType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='assign'][@name='Trans_EFTS_Inward_Inp']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='copy']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='to']</loc>
+      <line>109</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this node via attribute "variable" and make sure it is itself specified correctly.</fix>
+      <msg>The node &lt;bpel:to> refers to a bpel:variable (via the attribute "variable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Inv_efts_Inward']</loc>
+      <line>114</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:partnerLink specified on this activity via attribute "partnerLink" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:invoke> refers to a bpel:partnerLink (via the attribute "partnerLink") - this bpel:partnerLink needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Inv_efts_Inward']</loc>
+      <line>114</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this activity via attribute "inputVariable" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:invoke> refers to a bpel:variable (via the attribute "inputVariable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Inv_efts_Inward']</loc>
+      <line>114</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this activity via attribute "outputVariable" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:invoke> refers to a bpel:variable (via the attribute "outputVariable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Inv_efts_Inward']</loc>
+      <line>114</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns1:execute_ptt" is resolvable (check imports, value of "portType").</fix>
+      <msg>"portType" is set to "ns1:execute_ptt" on this &lt;bpel:invoke> activity but it cannot be resolved (check value of "portType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='assign'][@name='Tran_Efts_Inward_Reply']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='copy']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='to']</loc>
+      <line>121</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this node via attribute "variable" and make sure it is itself specified correctly.</fix>
+      <msg>The node &lt;bpel:to> refers to a bpel:variable (via the attribute "variable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='reply'][@name='replyOutput']</loc>
+      <line>125</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:partnerLink specified on this activity via attribute "partnerLink" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:reply> refers to a bpel:partnerLink (via the attribute "partnerLink") - this bpel:partnerLink needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='reply'][@name='replyOutput']</loc>
+      <line>125</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this activity via attribute "variable" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:reply> refers to a bpel:variable (via the attribute "variable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='reply'][@name='replyOutput']</loc>
+      <line>125</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "client:ASBB_eftspro_inward_SynchBPEL" is resolvable (check imports, value of "portType").</fix>
+      <msg>"portType" is set to "client:ASBB_eftspro_inward_SynchBPEL" on this &lt;bpel:reply> activity but it cannot be resolved (check value of "portType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='if'][@name='If1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='assign'][@name='TransEFRm']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='copy']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='to']</loc>
+      <line>140</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this node via attribute "variable" and make sure it is itself specified correctly.</fix>
+      <msg>The node &lt;bpel:to> refers to a bpel:variable (via the attribute "variable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='if'][@name='If1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Invoke_EFRM']</loc>
+      <line>144</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:partnerLink specified on this activity via attribute "partnerLink" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:invoke> refers to a bpel:partnerLink (via the attribute "partnerLink") - this bpel:partnerLink needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>warning</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='if'][@name='If1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Invoke_EFRM']</loc>
+      <line>144</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Check the bpel:variable specified on this activity via attribute "inputVariable" and make sure it is itself specified correctly.</fix>
+      <msg>The activity &lt;bpel:invoke> refers to a bpel:variable (via the attribute "inputVariable") - this bpel:variable needs to be defined correctly.</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='process']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='main']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='flow'][@name='Flow1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence'][@name='Sequence2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='scope'][@name='Scope2']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='if'][@name='If1']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='sequence']/*[namespace-uri()='http://docs.oasis-open.org/wsbpel/2.0/process/executable'][local-name()='invoke'][@name='Invoke_EFRM']</loc>
+      <line>144</line>
+      <col/>
+      <file>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</file>
+      <name>BPEL/ASBB_eftspro_inward_SynchBPEL.bpel</name>
+      <fix>Make sure that value "ns3:EFRMSend_ptt" is resolvable (check imports, value of "portType").</fix>
+      <msg>"portType" is set to "ns3:EFRMSend_ptt" on this &lt;bpel:invoke> activity but it cannot be resolved (check value of "portType", imports, WSDLs or XSDs).</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_INAU_FT']</loc>
+      <line>141</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMBINWARD}T24WebServicesImpl" for "ASBB_eftspro_inward_Med2" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_INAU_FT']</loc>
+      <line>141</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMBINWARD}T24WebServicesImpl" for "T24_Inward_INAU_FT" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_Batch_FT']</loc>
+      <line>149</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/TWS_CREATE_FTEFTSINWBATCH}T24WebServicesImpl" for "ASBB_eftspro_inward_Med2" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_Batch_FT']</loc>
+      <line>149</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/TWS_CREATE_FTEFTSINWBATCH}T24WebServicesImpl" for "T24_Inward_Batch_FT" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_DD_DNS']</loc>
+      <line>153</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS}T24WebServicesImpl" for "ASBB_eftspro_inward_Med2" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_DD_DNS']</loc>
+      <line>153</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/ALS_FUNDS_TRANSFER_INW_DD_DNS}T24WebServicesImpl" for "T24_Inward_DD_DNS" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_DD']</loc>
+      <line>157</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMT104NRTPMT}T24WebServicesImpl" for "ASBB_eftspro_inward_Med2" in WSDL Manager</msg>
+   </Fault>
+   <Fault>
+      <severity>error</severity>
+      <loc>/ns:composite/ns:wire/ns:target.uri[.='T24_Inward_DD']</loc>
+      <line>157</line>
+      <col>17</col>
+      <file>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</file>
+      <name>C:\JDeveloper\mywork\EFRM_UAT\ASBB_Inward_UnityPro\SOA\composite.xml</name>
+      <fix/>
+      <msg>Cannot find Port Type "{http://temenos.com/EFTSMT104NRTPMT}T24WebServicesImpl" for "T24_Inward_DD" in WSDL Manager</msg>
+   </Fault>
+</Faults>

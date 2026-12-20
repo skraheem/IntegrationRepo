@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wsdl:definitions name="ASBB_eftspro_inward_SynchBPEL" targetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:client="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_SynchBPEL" xmlns:ns1="http://www.bmiInward.org" xmlns:plnk="http://docs.oasis-open.org/wsbpel/2.0/plnktype">
+   <wsdl:types>
+      <schema xmlns="http://www.w3.org/2001/XMLSchema">
+         <import namespace="http://www.bmiInward.org" schemaLocation="../Schemas/Inward_efts_ReqRes.xsd"/>
+      </schema>
+   </wsdl:types>
+   <wsdl:message name="ASBB_eftspro_inward_SynchBPELRequestMessage">
+      <wsdl:part name="payload" element="ns1:EFTSInward"/>
+   </wsdl:message>
+   <wsdl:message name="ASBB_eftspro_inward_SynchBPELResponseMessage">
+      <wsdl:part name="payload" element="ns1:EFTSInward"/>
+   </wsdl:message>
+   <wsdl:portType name="ASBB_eftspro_inward_SynchBPEL">
+      <wsdl:operation name="process">
+         <wsdl:input message="client:ASBB_eftspro_inward_SynchBPELRequestMessage"/>
+         <wsdl:output message="client:ASBB_eftspro_inward_SynchBPELResponseMessage"/>
+      </wsdl:operation>
+   </wsdl:portType>
+   <plnk:partnerLinkType name="ASBB_eftspro_inward_SynchBPEL">
+      <plnk:role name="ASBB_eftspro_inward_SynchBPELProvider" portType="client:ASBB_eftspro_inward_SynchBPEL"/>
+   </plnk:partnerLinkType>
+</wsdl:definitions>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<wsdl:definitions name="ASBB_eftspro_inward_Med2"
+                  targetNamespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med2"
+                  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+                  xmlns:bpws="http://docs.oasis-open.org/wsbpel/2.0/process/executable"
+                  xmlns:plnk="http://docs.oasis-open.org/wsbpel/2.0/plnktype"
+                  xmlns:tns="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med2"
+                  xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <plnk:partnerLinkType name="ASBB_eftspro_inward_Med2.ASBB_eftspro_inward_Med2">
+    <plnk:role name="execute_ptt" portType="tns:execute_ptt"/>
+  </plnk:partnerLinkType>
+  <wsdl:import namespace="http://xmlns.oracle.com/ASBB_EFTS_Unity/ASBB_Inward_UnityPro/ASBB_eftspro_inward_Med2"
+               location="ASBB_eftspro_inward_Med2.wsdl"/>
+</wsdl:definitions>
